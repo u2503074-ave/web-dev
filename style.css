@@ -1,5 +1,33 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
 .box {
     background-color: lightpink;
-    border: 2px solid black;
+    border: 2px solid rgb(2, 2, 2);
+
+    /* Padding example */
     padding: 40px;
+
+    margin: 50px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: rgba(23, 139, 0, 0.486);
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+
+button {
+    background-color: rgb(247, 130, 227);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
 }
